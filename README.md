@@ -1,4 +1,4 @@
-# COVID19_2022_Mortality_Analysis_In_4_Countries
+# COVID19_2022_Mortality_Analysis_In_4_Countries Data Story
 ![COVID-19 2022 Mortality Analysis — Sudan, Egypt, Kenya & South Africa](./Banner%20image.jpg)
 https://github.com/owid/covid-19-data/blob/master/public/data/cases_deaths/total_deaths_per_million.csv 
 ### Data Quality & Cleaning Notes (2022)
