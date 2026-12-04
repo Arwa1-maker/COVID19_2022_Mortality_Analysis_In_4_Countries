@@ -21,7 +21,7 @@ Raw cumulative death counts can be misleading when comparing countries with subs
 
 To capture both baseline burden and within-year dynamics across all 365 days of 2022, four metrics were computed and formatted to two decimal places in `08_Start_End_2022`:
 
-| Country | Start of 2022 (Jan 1) | End of 2022 (Dec 31) | Net Change (2022) | Annual Average (2022) |
+| Country | Start of 2022 | End of 2022 (Dec 31) | Net Change (2022) | Annual Average (2022) |
 | :--- | :---: | :---: | :---: | :---: |
 | **Egypt** | 191.54 | 220.23 | 28.69 | 216.24 |
 | **Kenya** | 98.78 | 104.84 | 6.06 | 104.03 |
