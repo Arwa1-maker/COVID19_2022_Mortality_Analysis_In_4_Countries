@@ -38,8 +38,13 @@ To capture both baseline burden and within-year dynamics across all 365 days of 
 - Periodic staircase pattern was recognize, and a 7 day moving average chart was made to notice if it would smoothen the sharp periodic pattern noted in the daily differences chart. And Indeed, 7 day moving average demonstrates a smoothen pattern.
   ![Staircase pattern](staircase_pattern.png)
   **Reporting Context:** Periodic step-like jumps following zero-change days ("staircase" reporting pattern) indicate batch or delayed reporting updates rather than uniform daily counts, which should be considered when interpreting short-term shifts.
+  
+#### **Single Jump was noticed in Sudan 2022 Trend:**
+- Interestingly, Sudan had a major increase during a single day of the year which was: 6th of March. So net change of 2022 was compared to the net change without that day, and the numbers were totally different, as Sudan has a total net change of 34.34 which dropped magnificently into 14.96 when calculating the net change without the single day (6 March).
+
+
   #### Main Recommendation
-  - Instead of focusing solely on historical cumulative burdens, the editor should highlight the Net Change to guide targeted public awareness and resource allocation.
+- Instead of focusing solely on historical cumulative burdens, the editor should highlight the Net Change to guide targeted public awareness and resource allocation.
 For instance, despite Egypt's higher baseline, Sudan's higher net increase (+34.34 vs. +28.69) indicates an active, ongoing surge that requires immediate attention.
 #### Limitation
 - The analysis relies on reported deaths. The significant increase in Sudan (51%) may partially reflect improvements in the country's reporting infrastructure rather than a purely higher mortality rate. Underreporting remains a major challenge in cross-country comparisons and readers should interpret these spikes with caution.
