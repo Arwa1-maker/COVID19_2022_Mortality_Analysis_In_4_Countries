@@ -41,7 +41,7 @@ To capture both baseline burden and within-year dynamics across all 365 days of 
   
 #### **Single Jump was noticed in Sudan 2022 Trend:**
 - Interestingly, Sudan had a major increase during a single day of the year which was: 6th of March. So net change of 2022 was compared to the net change without that day, and the numbers were totally different, as Sudan has a total net change of 34.34 which dropped magnificently into 14.96 when calculating the net change without the single day (6 March).
-
+![Net Change Comparison Without 6 March](Net_Change_Comparison_Without_6_March.png)
 
   #### Main Recommendation
 - Instead of focusing solely on historical cumulative burdens, the editor should highlight the Net Change to guide targeted public awareness and resource allocation.
