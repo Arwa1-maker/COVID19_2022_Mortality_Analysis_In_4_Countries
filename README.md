@@ -21,12 +21,12 @@ Raw cumulative death counts can be misleading when comparing countries with subs
 
 To capture both baseline burden and within-year dynamics across all 365 days of 2022, four metrics were computed and formatted to two decimal places in `08_Start_End_2022`:
 
-| Country | Start of 2022 | End of 2022 (Dec 31) | Net Change (2022) | Annual Average (2022) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Egypt** | 191.54 | 220.23 | 28.69 | 216.24 |
-| **Kenya** | 98.78 | 104.84 | 6.06 | 104.03 |
-| **South Africa** | 1455.20 | 1644.29 | 189.09 | 1609.79 |
-| **Sudan** | 66.78 | 101.13 | 34.34 | 95.37 |
+| Country | Start of 2022 | End of 2022 (Dec 31) | Net Change (2022) |
+| :--- | :---: | :---: | :---: |
+| **Egypt** | 191.54 | 220.23 | 28.69 |
+| **Kenya** | 98.78 | 104.84 | 6.06 |
+| **South Africa** | 1455.20 | 1644.29 | 189.09 |
+| **Sudan** | 66.78 | 101.13 | 34.34 |
 
 #### Highlights & Analytical Interpretation
 - **Baseline vs. Within-Year Net Change:** Pairing side-by-side clustered column charts for **Start of 2022 Deaths per Million** and **Net Change in Reported COVID-19 Deaths per Million (2022)** reveals an important distinction between cumulative burden and 2022 net velocity.
