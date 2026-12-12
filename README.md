@@ -44,6 +44,6 @@ To capture both baseline burden and within-year dynamics across all 365 days of 
 ![Net Change Comparison Without 6 March](Net_Change_Comparison_Without_6_March.png)
 
   #### Main Recommendation
-- In addition to publishing the comparison between Net change during 2022 and cumulative values, we recommend also highlighting the massive difference in Sudan net change as a result of only one day during the whole year. Which requires further investigation on the cause of that jump. 
+- In addition to publishing the comparison between Net change during 2022 and cumulative values, we recommend also highlighting the massive difference in Sudan net change as a result of only one day during the whole year. Which requires further investigation on the cause of that jump. To identify whether it was an aggregate report rathar than a single day increase.
 #### Limitation
 - The analysis relies on reported deaths. The significant increase in Sudan (51%) may partially reflect improvements in the country's reporting infrastructure rather than a purely higher mortality rate. Underreporting remains a major challenge in cross-country comparisons and readers should interpret these spikes with caution.
