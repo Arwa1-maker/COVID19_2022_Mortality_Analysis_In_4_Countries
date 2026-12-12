@@ -33,9 +33,7 @@ To capture both baseline burden and within-year dynamics across all 365 days of 
 - **Sudan vs. Egypt & Kenya:** Although Egypt entered and exited 2022 with a higher cumulative rate than Sudan (`220.23` vs. `101.13` per million), Sudan experienced a larger net increase during 2022 (`+34.34` vs. `+28.69` per million), while Kenya showed the smallest net rise (`+6.06` per million). South Africa remained highest on both metrics (`1455.20` start; `+189.09` net change).
 
 ![COVID-19 Deaths Comparison](deaths_comparison_charts.png)
-#### Percentage Growth of deaths Analysis
-- **Percentage growth of deaths per million in each country was calculated, with Sudan showing the highest percentage with 51% increase in the annual deaths per million in 2022**
- ![Percentage Growth of deaths Analysis](percentage_growth.png)
+
 #### **Staircase pattern**
 - Periodic staircase pattern was recognize, and a 7 day moving average chart was made to notice if it would smoothen the sharp periodic pattern noted in the daily differences chart. And Indeed, 7 day moving average demonstrates a smoothen pattern.
   ![Staircase pattern](staircase_pattern.png)
