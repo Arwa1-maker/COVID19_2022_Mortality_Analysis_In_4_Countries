@@ -40,10 +40,11 @@ To capture both baseline burden and within-year dynamics across all 365 days of 
   **Reporting Context:** Periodic step-like jumps following zero-change days ("staircase" reporting pattern) indicate batch or delayed reporting updates rather than uniform daily counts, which should be considered when interpreting short-term shifts.
   
 #### **Single Jump was noticed in Sudan 2022 Trend:**
-- Interestingly, Sudan had a major increase during a single day of the year which was: 6th of March. So net change of 2022 was compared to the net change without that day, and the numbers were totally different, as Sudan has a total 2022 net change of 34.34 which dropped magnificently into 14.96 when calculating the net change without the single day (6 March).
+- Interestingly, Sudan had a major increase during a single day of the year which was: 6th of March.
+- Accordingly, the net change of 2022 was compared to the net change without that day, and the numbers were totally different, as Sudan has a total 2022 net change of 34.34 which dropped magnificently into 14.96 when calculating the net change without the single day (6 March).
 ![Net Change Comparison Without 6 March](Net_Change_Comparison_Without_6_March.png)
 
   #### Main Recommendation
-- In addition to publishing the comparison between Net change during 2022 and cumulative values, we recommend also highlighting the massive difference in Sudan net change as a result of only one day during the whole year. Which requires further investigation on the cause of that jump. To identify whether it was an aggregate report rathar than a single day increase.
+- In addition to publishing the comparison between Net change during 2022 and baseline cumulative values, we recommend also highlighting the massive difference in Sudan net change as a result of only one day during the whole year. Which requires further investigation on the cause of that jump. To identify whether it was an aggregate report rathar than a single day increase.
 #### Limitation
-- The analysis relies on reported deaths. The significant increase in Sudan (51%) may partially reflect improvements in the country's reporting infrastructure rather than a purely higher mortality rate. Underreporting remains a major challenge in cross-country comparisons and readers should interpret these spikes with caution.
+- The analysis relies on reported deaths. The significant increase in Sudan may partially reflect improvements in the country's reporting infrastructure rather than a purely higher mortality rate. Underreporting remains a major challenge in cross-country comparisons and readers should interpret these spikes with caution.
